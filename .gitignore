@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Secrets — NEVER push these
+.env
+*.env
+GROQ_API_KEY
+
+# Local data / big files
+*.zip
+data/uploads/*.pdf
+data/uploads/*.docx
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+

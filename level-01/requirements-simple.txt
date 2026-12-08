@@ -1,0 +1,7 @@
+langchain==0.3.25
+langchain-community==0.3.24
+langchain-huggingface==0.1.2
+langchain-groq==0.2.5
+langchain-text-splitters==0.3.8
+sentence-transformers==3.0.1
+faiss-cpu==1.8.0
