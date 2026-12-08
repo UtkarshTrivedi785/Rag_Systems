@@ -1,0 +1,9 @@
+CCNA 200-301 Notes
+
+A VLAN is a Virtual Local Area Network. It divides a single physical network into multiple logical broadcast domains. Devices in different VLANs cannot communicate without a router or Layer 3 switch.
+
+Trunk ports carry traffic for multiple VLANs between switches. They use 802.1Q tagging to identify which VLAN each frame belongs to. The native VLAN is the one whose traffic is sent untagged on a trunk, by default VLAN 1.
+
+Access ports belong to a single VLAN and connect to end devices like PCs and printers.
+
+Subnetting divides a large IP network into smaller subnetworks. For example, the network 192.168.1.0/24 can be divided into two /25 subnets: 192.168.1.0/25 and 192.168.1.128/25, each with 126 usable host addresses.

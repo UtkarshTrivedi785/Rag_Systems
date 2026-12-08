@@ -1,0 +1,11 @@
+Door Intrusion and Open-Close Detection System
+
+This system is built on an ESP32 microcontroller with an HW-290 board. The HW-290 contains an MPU6050 IMU and a QMC5883L magnetometer at address 0x0D.
+
+The SW-420 vibration sensor detects slams. Its AO pin is connected to GPIO34 of the ESP32. The slam threshold was raised to 2000 on the ADC scale of 0 to 4095.
+
+The buzzer is driven by a BC547 NPN transistor. The base of the BC547 is connected via a 600 ohm resistor to GPIO13. The collector goes to the buzzer negative terminal and the emitter goes to GND.
+
+The status LED is connected to GPIO25 via a 220 ohm resistor. CLOSED is solid ON, OPEN is a slow blink of 500ms, and SLAMMED is a fast blink of 120ms for 5 seconds.
+
+Power comes from a 5V adapter charging two 18650 batteries in parallel via a TP4056 module. An XL6009 boost converter provides 5V backup when mains power fails. A 1000uF capacitor is placed across the boost output to prevent brownouts during Wi-Fi transmission.

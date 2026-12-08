@@ -1,0 +1,13 @@
+Retrieval Augmented Generation Basics
+
+RAG stands for Retrieval Augmented Generation. It has three steps: Retrieve, Augment, and Generate.
+
+First, Retrieve finds the most relevant chunks from your documents using embeddings and vector search. Second, Augment puts those chunks into the prompt along with the user question. Third, Generate lets the LLM answer using only that context.
+
+LLMs hallucinate because they are trained on data up to a cutoff date and do not know your private documents. RAG fixes this by giving the LLM the relevant facts at query time, like an open-book exam.
+
+Chunking is the process of cutting documents into small pieces, usually 500 to 1000 characters, with a small overlap of 50 to 100 characters. This is needed because LLMs have a limited context window and cannot read a whole 200 page document for every question.
+
+Embeddings convert text into vectors, which are lists of numbers. Similar meanings have similar vectors. Cosine similarity measures how close two vectors are. A score of 1.0 means same meaning, 0.0 means unrelated.
+
+RAG is better than fine-tuning for private and changing documents because you can update the documents instantly without retraining the model, and you can cite the exact source chunk used for the answer.
