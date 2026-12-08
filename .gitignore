@@ -9,16 +9,28 @@ venv/
 # Secrets — NEVER push these
 .env
 *.env
-GROQ_API_KEY
 
-# Local data / big files
+# Zips — never push
 *.zip
-data/uploads/*.pdf
-data/uploads/*.docx
+
+# Test docs: ignore EVERYTHING in these folders except the 3 sample files.
+# The 3 samples stay in the repo so the code runs for anyone who downloads it.
+# Anything else you drop in docs/ or uploads/ (like your syllabus) stays on your laptop only.
+level-01/docs/*
+!level-01/docs/door-system.txt
+!level-01/docs/ccna-notes.txt
+!level-01/docs/rag-basics.txt
+level-02/data/uploads/*
+!level-02/data/uploads/door-system.txt
+!level-02/data/uploads/ccna-notes.txt
+!level-02/data/uploads/rag-basics.txt
+level-03/data/uploads/*
+!level-03/data/uploads/door-system.txt
+!level-03/data/uploads/ccna-notes.txt
+!level-03/data/uploads/rag-basics.txt
 
 # OS / editor
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
-
